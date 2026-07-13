@@ -23,4 +23,4 @@ Design, build and operate a modern cloud platform following engineering best pra
 
 ---
 
-Created by Jose Luis Roldan Sosa
+Created by Jose Luis Roldan Sosa.
